@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace WebDogApp.Core.Domain
-{
+namespace WebDogApp.Infrastructure.Data.Domain;
+
     public class Breed
     {
         [Key]
@@ -11,4 +11,3 @@ namespace WebDogApp.Core.Domain
         [StringLength(50)]
         public string Name { get; set; } = null!;
     }
-}

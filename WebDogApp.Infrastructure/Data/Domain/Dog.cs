@@ -1,8 +1,8 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace WebDogApp.Core.Domain
-{
+namespace WebDogApp.Infrastructure.Data.Domain;
+
     public class Dog
     {
         [Key]
@@ -22,6 +22,5 @@ namespace WebDogApp.Core.Domain
         public int BreedId { get; set; }
 
         [ForeignKey(nameof(BreedId))]
-        public Breed Breed { get; set; } = null!;
+        public virtual Breed Breed { get; set; } = null!;
     }
-}

@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using WebDogApp.Core.Domain;
+using WebDogApp.Infrastructure.Data.Domain;
 using WebDogApp.Infrastructure.Data;
 
 namespace WebDogApp2026.Controllers

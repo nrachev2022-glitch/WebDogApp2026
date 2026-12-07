@@ -224,7 +224,7 @@ namespace WebDogApp.Infrastructure.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
-            modelBuilder.Entity("WebDogApp.Core.Domain.Breed", b =>
+            modelBuilder.Entity("WebDogApp.Infrastructure.Data.Domain.Breed", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -242,7 +242,7 @@ namespace WebDogApp.Infrastructure.Migrations
                     b.ToTable("Breeds");
                 });
 
-            modelBuilder.Entity("WebDogApp.Core.Domain.Dog", b =>
+            modelBuilder.Entity("WebDogApp.Infrastructure.Data.Domain.Dog", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -324,9 +324,9 @@ namespace WebDogApp.Infrastructure.Migrations
                         .IsRequired();
                 });
 
-            modelBuilder.Entity("WebDogApp.Core.Domain.Dog", b =>
+            modelBuilder.Entity("WebDogApp.Infrastructure.Data.Domain.Dog", b =>
                 {
-                    b.HasOne("WebDogApp.Core.Domain.Breed", "Breed")
+                    b.HasOne("WebDogApp.Infrastructure.Data.Domain.Breed", "Breed")
                         .WithMany()
                         .HasForeignKey("BreedId")
                         .OnDelete(DeleteBehavior.Cascade)
