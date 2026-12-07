@@ -1,0 +1,22 @@
+﻿@model IEnumerable<WebDogApp.Core.Domain.Breed>
+@{
+    ViewData["Title"] = "Породи";
+}
+
+<h2>Списък с породи</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Име</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+            </tr>
+        }
+    </tbody>
+</table>
